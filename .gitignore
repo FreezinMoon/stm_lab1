@@ -1,0 +1,16 @@
+.settings/
+.project
+.cproject
+.launches/
+*.launch
+
+Debug/
+Release/
+build/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+
+STM32CubeIDE/.metadata/
